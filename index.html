@@ -7,21 +7,22 @@
 <style>
   /* CAMBIA LOS COLORES AQUÍ */
   :root{
-    --fondo:#f7f8fc;
-    --principal:#1d2a6b;
-    --acento:#7c5cff;
-    --detalle:#f2b705;
+    --fondo:#f7f5fa;
+    --principal:#5f259f;
+    --acento:#3d1666;
+    --detalle:#e3b93e;
     --tarjeta:#ffffff;
-    --texto:#171a2e;
-    --texto-suave:#5d637e;
-    --borde:#dde1f2;
+    --texto:#1b1029;
+    --texto-suave:#4c4258;
+    --borde:#ddd3ec;
+    --lila:#ddd0f7; /* lila de pg, un poquito más claro */
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--fondo);color:var(--texto)}
   .contenedor{max-width:1180px;margin:0 auto;padding:24px}
   header{background:var(--principal);color:white;border-radius:28px;padding:34px}
   header h1{margin:0;font-size:clamp(36px,6vw,60px);letter-spacing:-1px}
-  header p{margin:8px 0 0;color:#dfe3ff;font-size:20px}
+  header p{margin:8px 0 0;color:#e9ddff;font-size:20px}
   nav{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}
   nav a{background:var(--tarjeta);border:2px solid var(--borde);border-radius:22px;padding:18px;text-align:center;color:var(--texto);font-weight:bold;text-decoration:none}
   nav a.activo{background:var(--detalle)}
@@ -29,7 +30,7 @@
   h2{margin-top:0}
   .quick,.articulos,.datos,.guia{display:grid;gap:16px}
   .quick{grid-template-columns:repeat(3,1fr)}
-  .quick article,.articulo,.dato,.guia article{background:#f0efff;border-radius:20px;padding:20px}
+  .quick article,.articulo,.dato,.guia article{background:#efe9fb;border-radius:20px;padding:20px}
   .principal{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:start}
   .imagen{background:linear-gradient(135deg,var(--principal),var(--acento));color:white;border-radius:22px;min-height:230px;display:grid;place-items:center;text-align:center;padding:24px}
   .imagen strong{font-size:42px}
@@ -41,7 +42,7 @@
   .articulo h3{margin-top:0}
   .categoria{color:var(--acento);font-weight:bold;text-transform:uppercase;font-size:13px}
   .guia{grid-template-columns:repeat(4,1fr)}
-  .calendario{background:#eaf2ff}
+  .calendario{background:#e7dcff}
   input{width:100%;padding:14px;border:2px solid var(--borde);border-radius:16px;font-size:16px;margin-bottom:18px}
   .encuesta button{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;border:2px solid var(--borde);border-radius:16px;background:white;cursor:pointer;font-size:16px}
   footer{color:var(--texto-suave);text-align:center;padding:28px}
