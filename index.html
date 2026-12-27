@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TheSportByHer · Básquetbol</title>
+<style>
+  /* CAMBIA LOS COLORES AQUÍ */
+  :root{
+    --fondo:#f6f4ff;
+    --principal:#5b3dc4;
+    --principal-oscuro:#402a91;
+    --acento:#ffd166;
+    --tarjeta:#ffffff;
+    --texto:#231b4b;
+    --texto-suave:#5b508c;
+    --borde:#cdc5f5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--fondo);color:var(--texto)}
+  .contenedor{max-width:1180px;margin:0 auto;padding:24px}
+  header{background:var(--principal);color:white;border-radius:28px;padding:32px}
+  header h1{margin:0;font-size:clamp(34px,6vw,58px)}
+  header p{margin:8px 0 0;color:#e1daff;font-size:20px}
+  nav{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}
+  nav a{background:var(--tarjeta);border:2px solid var(--borde);border-radius:22px;padding:18px;text-align:center;color:var(--texto);font-weight:bold;text-decoration:none}
+  nav a.activo{background:var(--acento)}
+  section{background:var(--tarjeta);border:2px solid var(--borde);border-radius:26px;padding:24px;margin:22px 0}
+  .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .quick article{background:#ede9ff;border-radius:20px;padding:20px}
+  .principal{display:grid;grid-template-columns:2fr 1fr;gap:22px}
+  .imagen{background:var(--principal-oscuro);color:white;border-radius:22px;min-height:220px;display:grid;place-items:center;text-align:center;padding:24px}
+  .boton{display:inline-block;background:var(--acento);color:var(--texto);padding:10px 18px;border-radius:999px;font-weight:bold;text-decoration:none}
+  .nota{border:2px solid var(--borde);border-radius:20px;padding:18px;margin:14px 0}
+  .calendario{background:#e8f0ff}
+  @media(max-width:800px){nav,.quick,.principal{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <header>
+    <h1>TheSportByHer</h1>
+    <p>Básquetbol · el deporte, contado por ella</p>
+  </header>
+
+  <nav>
+    <a href="#">College</a>
+    <a class="activo" href="#">WNBA</a>
+    <a href="#">Unrivaled</a>
+    <a href="#">EuroLeague</a>
+  </nav>
+
+  <section>
+    <h2>Quick Ones</h2>
+    <div class="quick">
+      <article><strong>¿Dónde ver</strong><br>basquetbol femenil?</article>
+      <article><strong>Calendario</strong><br>acceso rápido</article>
+      <article><strong>Adivina la</strong><br>jugadora</article>
+    </div>
+  </section>
+
+  <div class="principal">
+    <section>
+      <div class="imagen"><div><strong>IMAGEN / ANIMACIÓN</strong><br>de la nota destacada</div></div>
+      <h2>Título de la nota reciente</h2>
+      <p>Sinopsis cortita para enganchar y que den clic…</p>
+      <a class="boton" href="#">Leer nota</a>
+    </section>
+
+    <aside>
+      <h2>Notas recientes o destacadas</h2>
+      <article class="nota"><strong>Nota 1</strong><br>título + fecha</article>
+      <article class="nota"><strong>Nota 2</strong><br>título + fecha</article>
+    </aside>
+  </div>
+
+  <section class="calendario">
+    <h2>Espacio de calendario</h2>
+    <p>Lugar y contenido pendientes de decidir.</p>
+  </section>
+</div>
+</body>
+</html>
