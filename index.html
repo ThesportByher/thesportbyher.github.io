@@ -7,33 +7,45 @@
 <style>
   /* CAMBIA LOS COLORES AQUÍ */
   :root{
-    --fondo:#f6f4ff;
-    --principal:#5b3dc4;
-    --principal-oscuro:#402a91;
-    --acento:#ffd166;
+    --fondo:#f7f8fc;
+    --principal:#1d2a6b;
+    --acento:#7c5cff;
+    --detalle:#f2b705;
     --tarjeta:#ffffff;
-    --texto:#231b4b;
-    --texto-suave:#5b508c;
-    --borde:#cdc5f5;
+    --texto:#171a2e;
+    --texto-suave:#5d637e;
+    --borde:#dde1f2;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--fondo);color:var(--texto)}
   .contenedor{max-width:1180px;margin:0 auto;padding:24px}
-  header{background:var(--principal);color:white;border-radius:28px;padding:32px}
-  header h1{margin:0;font-size:clamp(34px,6vw,58px)}
-  header p{margin:8px 0 0;color:#e1daff;font-size:20px}
+  header{background:var(--principal);color:white;border-radius:28px;padding:34px}
+  header h1{margin:0;font-size:clamp(36px,6vw,60px);letter-spacing:-1px}
+  header p{margin:8px 0 0;color:#dfe3ff;font-size:20px}
   nav{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}
   nav a{background:var(--tarjeta);border:2px solid var(--borde);border-radius:22px;padding:18px;text-align:center;color:var(--texto);font-weight:bold;text-decoration:none}
-  nav a.activo{background:var(--acento)}
+  nav a.activo{background:var(--detalle)}
   section{background:var(--tarjeta);border:2px solid var(--borde);border-radius:26px;padding:24px;margin:22px 0}
-  .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .quick article{background:#ede9ff;border-radius:20px;padding:20px}
-  .principal{display:grid;grid-template-columns:2fr 1fr;gap:22px}
-  .imagen{background:var(--principal-oscuro);color:white;border-radius:22px;min-height:220px;display:grid;place-items:center;text-align:center;padding:24px}
-  .boton{display:inline-block;background:var(--acento);color:var(--texto);padding:10px 18px;border-radius:999px;font-weight:bold;text-decoration:none}
-  .nota{border:2px solid var(--borde);border-radius:20px;padding:18px;margin:14px 0}
-  .calendario{background:#e8f0ff}
-  @media(max-width:800px){nav,.quick,.principal{grid-template-columns:1fr}}
+  h2{margin-top:0}
+  .quick,.articulos,.datos,.guia{display:grid;gap:16px}
+  .quick{grid-template-columns:repeat(3,1fr)}
+  .quick article,.articulo,.dato,.guia article{background:#f0efff;border-radius:20px;padding:20px}
+  .principal{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:start}
+  .imagen{background:linear-gradient(135deg,var(--principal),var(--acento));color:white;border-radius:22px;min-height:230px;display:grid;place-items:center;text-align:center;padding:24px}
+  .imagen strong{font-size:42px}
+  .boton{display:inline-block;background:var(--detalle);color:var(--texto);padding:11px 18px;border-radius:999px;font-weight:bold;text-decoration:none;border:0;cursor:pointer}
+  .nota{border:2px solid var(--borde);border-radius:20px;padding:18px;margin:14px 0;background:white}
+  .datos{grid-template-columns:repeat(4,1fr);margin-top:18px}
+  .dato strong{font-size:28px;display:block}
+  .articulos{grid-template-columns:repeat(3,1fr)}
+  .articulo h3{margin-top:0}
+  .categoria{color:var(--acento);font-weight:bold;text-transform:uppercase;font-size:13px}
+  .guia{grid-template-columns:repeat(4,1fr)}
+  .calendario{background:#eaf2ff}
+  input{width:100%;padding:14px;border:2px solid var(--borde);border-radius:16px;font-size:16px;margin-bottom:18px}
+  .encuesta button{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;border:2px solid var(--borde);border-radius:16px;background:white;cursor:pointer;font-size:16px}
+  footer{color:var(--texto-suave);text-align:center;padding:28px}
+  @media(max-width:850px){nav,.quick,.principal,.articulos,.datos,.guia{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -44,10 +56,10 @@
   </header>
 
   <nav>
-    <a href="#">College</a>
-    <a class="activo" href="#">WNBA</a>
-    <a href="#">Unrivaled</a>
-    <a href="#">EuroLeague</a>
+    <a href="#college">College</a>
+    <a class="activo" href="#wnba">WNBA</a>
+    <a href="#unrivaled">Unrivaled</a>
+    <a href="#euroleague">EuroLeague</a>
   </nav>
 
   <section>
@@ -59,25 +71,85 @@
     </div>
   </section>
 
-  <div class="principal">
+  <div class="principal" id="wnba">
     <section>
-      <div class="imagen"><div><strong>IMAGEN / ANIMACIÓN</strong><br>de la nota destacada</div></div>
-      <h2>Título de la nota reciente</h2>
-      <p>Sinopsis cortita para enganchar y que den clic…</p>
-      <a class="boton" href="#">Leer nota</a>
+      <div class="imagen"><div><strong>68 – 63</strong><br>Finales 2026 · Juego 7</div></div>
+      <p class="categoria">Nota destacada · WNBA</p>
+      <h2>Campeonas en su segunda temporada: las Valkyries conquistan la WNBA</h2>
+      <p>Golden State venció 68-63 a Atlanta Dream en un Juego 7 de infarto en el Chase Center. Gabby Williams, con 30 puntos, fue la MVP de las Finales.</p>
+      <a class="boton" href="#articulos">Leer la crónica</a>
+      <div class="datos">
+        <article class="dato"><strong>68–63</strong>Marcador del Juego 7</article>
+        <article class="dato"><strong>Juego 7</strong>31 de octubre de 2026</article>
+        <article class="dato"><strong>30 pts</strong>Gabby Williams, MVP</article>
+        <article class="dato"><strong>2ª</strong>temporada y ya campeonas</article>
+      </div>
     </section>
 
     <aside>
       <h2>Notas recientes o destacadas</h2>
-      <article class="nota"><strong>Nota 1</strong><br>título + fecha</article>
-      <article class="nota"><strong>Nota 2</strong><br>título + fecha</article>
+      <article class="nota"><strong>Gabby Williams</strong><br>la MVP que apareció cuando más pesaba el balón</article>
+      <article class="nota"><strong>Gabriela Jáquez</strong><br>de UCLA al Chicago Sky como pick número 5</article>
+      <article class="nota"><strong>Portland y Toronto</strong><br>la liga se expande y el mapa cambia</article>
     </aside>
   </div>
 
+  <section id="articulos">
+    <h2>Últimos artículos</h2>
+    <p>Crónicas, perfiles y guías para seguir la liga.</p>
+    <input id="buscador" type="search" placeholder="Buscar artículos…">
+    <div class="articulos" id="lista-articulos">
+      <article class="articulo"><p class="categoria">Crónica</p><h3>Campeonas en su segunda temporada: las Valkyries conquistan la WNBA</h3><p>Golden State venció 68-63 a Atlanta Dream en el Juego 7.</p></article>
+      <article class="articulo"><p class="categoria">Perfil</p><h3>Gabby Williams: la MVP que apareció cuando más pesaba el balón</h3><p>30 puntos en el juego decisivo para empujar a las Valkyries al título.</p></article>
+      <article class="articulo"><p class="categoria">Perfil</p><h3>Gabriela Jáquez: de UCLA al Chicago Sky</h3><p>La selección número 5 global del Draft 2026.</p></article>
+      <article class="articulo"><p class="categoria">Fenómeno</p><h3>El fenómeno Caitlin Clark</h3><p>El 22 del Indiana Fever y la imagen más reconocible de la nueva era.</p></article>
+      <article class="articulo"><p class="categoria">Perfil</p><h3>A'ja Wilson y el arte de dominar sin hacer ruido</h3><p>Dominio, constancia y presencia en cada partido.</p></article>
+      <article class="articulo"><p class="categoria">Perfil</p><h3>Paige Bueckers: la número 1 que juega como veterana</h3><p>La base de Dallas Wings y su madurez impropia de su edad.</p></article>
+      <article class="articulo"><p class="categoria">Perfil</p><h3>Napheesa Collier: la estrella completa de Minnesota</h3><p>Una jugadora total en ambos lados de la cancha.</p></article>
+      <article class="articulo"><p class="categoria">Equipos</p><h3>Las Liberty de Breanna Stewart quieren su trono de vuelta</h3><p>New York busca recuperar el lugar más alto.</p></article>
+      <article class="articulo"><p class="categoria">Liga</p><h3>Portland y Toronto: la liga se expande y el mapa cambia</h3><p>La WNBA creció a 15 franquicias en 2026.</p></article>
+    </div>
+  </section>
+
+  <section class="encuesta">
+    <h2>Encuesta de la semana</h2>
+    <p>¿Quién fue la jugadora de la temporada 2026? Toca tu favorita.</p>
+    <button onclick="votar(this)">Gabby Williams · Golden State Valkyries</button>
+    <button onclick="votar(this)">Caitlin Clark · Indiana Fever</button>
+    <button onclick="votar(this)">A'ja Wilson · Las Vegas Aces</button>
+    <button onclick="votar(this)">Paige Bueckers · Dallas Wings</button>
+    <p id="voto"></p>
+  </section>
+
+  <section>
+    <h2>Guía rápida para empezar</h2>
+    <p>¿Nueva en la WNBA? Esto es lo mínimo para disfrutarla desde el primer partido.</p>
+    <div class="guia">
+      <article><strong>1. La temporada va de mayo a octubre</strong><p>Temporada regular en verano, playoffs en otoño y Finales al cierre.</p></article>
+      <article><strong>2. Elige un equipo… o una jugadora</strong><p>Mucha gente empieza siguiendo a una estrella y el equipo llega solo.</p></article>
+      <article><strong>3. La liga creció en 2026</strong><p>Portland y Toronto se sumaron: ya son 15 franquicias.</p></article>
+      <article><strong>4. Commissioner's Cup</strong><p>El torneo dentro de la temporada, con su propia final.</p></article>
+    </div>
+  </section>
+
   <section class="calendario">
     <h2>Espacio de calendario</h2>
-    <p>Lugar y contenido pendientes de decidir.</p>
+    <p>Lugar y contenido pendientes de decidir contigo.</p>
   </section>
+
+  <footer>TheSportByHer · Un blog personal de aficionada, sin afiliación con la liga.</footer>
 </div>
+<script>
+  const buscador=document.getElementById('buscador');
+  buscador.addEventListener('input',()=>{
+    const q=buscador.value.toLowerCase();
+    document.querySelectorAll('.articulo').forEach(a=>{
+      a.style.display=a.textContent.toLowerCase().includes(q)?'':'none';
+    });
+  });
+  function votar(boton){
+    document.getElementById('voto').textContent='Votaste por '+boton.textContent+'. ¡Gracias por participar!';
+  }
+</script>
 </body>
 </html>
